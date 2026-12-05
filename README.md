@@ -2,7 +2,7 @@
 
 A rotating 3D Christmas tree drawn entirely in ASCII on an HTML canvas. Once the tree is built, a sparkling light flies around it, writes **"Merry Christmas!"** in red script, then the letters vanish in a burst of sparkles while the tree keeps turning.
 
-**Live demo:** https://dhruvj-git.github.io/christmas-tree/
+**Live demo:** https://dhruvj-git.github.io/ASCII-christmas-tree/
 
 ## Features
 
