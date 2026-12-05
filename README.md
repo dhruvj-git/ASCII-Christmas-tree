@@ -47,11 +47,6 @@ On most browsers sound only starts after your first tap or click. This is a brow
 | The script font | the `Great Vibes` entries in the font link and in the letter drawing code |
 | The song | `SP_URI` in the music script (a Spotify track URI) |
 
-## A note on music
-
-The song plays through Spotify's own embedded player. Visitors who aren't logged in to Spotify get a 30-second preview.
-
-Please **don't commit audio files** of copyrighted songs to this repo. Publishing someone else's recording without a licence isn't allowed.
 
 ## Built with
 
